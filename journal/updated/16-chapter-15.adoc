@@ -209,8 +209,9 @@ William Edmundson
 
 --
 
-[.offset]
-In the following sections of his journal,
+[quote]
+____
++++[+++Editor`'s note: In the following sections of his journal,
 Edmundson continues to give an account of his travels and labors in the gospel,
 visiting Friends throughout Ireland and making journeys into England in 1702 and 1703.
 These accounts consist largely of brief descriptions of meetings and church affairs,
@@ -221,7 +222,9 @@ After returning home from England in 1703, he continued visiting meetings in Ire
 but by 1704 his increasing age and bodily weakness had largely confined him to meetings
 nearer to home.
 
-His journal continues:
+[.offset]
+His journal continues:]
+____
 
 At home my illness increased, so that my whole body was under great affliction and pain,
 even near unto death. Nothing could give me relief,
@@ -296,8 +299,10 @@ thereof--even as the flesh that God gave to the Jews in the wilderness,
 when they slighted the bread which He gave them from heaven,
 and lusted after the flesh-pots, onions and garlic, in Egypt.
 
-[.offset]
-From 1705 to 1710, William Edmundson was enabled to continue his travels in the service
+[quote]
+____
++++[+++Editor`'s note: From 1705 to 1710,
+William Edmundson was enabled to continue his travels in the service
 of the gospel, visiting Friends in various parts of Ireland and often attending the
 National Meetings in Dublin. Though increasingly burdened with age and bodily weakness,
 he labored to encourage Friends, preach to others, and maintain good order in the church,
@@ -306,7 +311,9 @@ meetings, he relates the opposition he sometimes encountered,
 his concern for Friends who were imprisoned over tithes,
 and his wife`'s long illness and surprising recovery.
 
-His journal resumes in 1711:
+[.offset]
+His journal resumes in 1711:]
+____
 
 Our Quarterly Meeting for Leinster being appointed at Castledermot,
 having felt some drawings upon my spirit, I went there,

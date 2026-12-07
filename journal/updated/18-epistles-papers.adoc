@@ -120,6 +120,7 @@ W+++.+++ E.
 [.blurb]
 === Part of a Letter written by William Edmundson, at Barbados, to Friends in Ireland; dated the 8th of the First month, 1675.
 
+[.salutation]
 My love is to all dear Friends.
 
 It is not distance or length of time, tribulations or peril by sea or land, though many,

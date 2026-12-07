@@ -1,7 +1,9 @@
 == Chapter XIV.
 
-[.offset]
-+++[+++From 1694 to 1696, much of William Edmundson`'s journal consists of an account of his
+[quote]
+____
++++[+++Editor`'s note: From 1694 to 1696,
+much of William Edmundson`'s journal consists of an account of his
 travels and labors among Friends, mentioning the places he visited and the meetings he
 attended, but giving few details of his personal experience. During this time,
 he attended the Yearly Meeting in London and visited Friends throughout parts of England
@@ -10,9 +12,11 @@ returning home between journeys and assisting Friends in their meetings and in t
 affairs of the church. He also joined in efforts to oppose legislation concerning the
 recovery of tithes. Though weakness prevented him from traveling to London in 1696,
 he later resumed his visits in Ireland, and attended the National Half-year`'s Meeting in
-Dublin.]
+Dublin.
 
-His journal continues:
+[.offset]
+His journal continues:]
+____
 
 After the service of this meeting was over,
 I took my leave of Friends and brethren in the overflowings of the love of God,
@@ -80,8 +84,9 @@ This meeting held by adjournment three days, in which the Lord renewed my streng
 and I was glad that I was there for the service`'s sake. When it was over,
 I returned home in the end of the eleventh month, 1696.
 
-[.offset]
-+++[+++In 1697, Edmundson again travelled among Friends in Wales and England,
+[quote]
+____
++++[+++Editor`'s note: In 1697, Edmundson again travelled among Friends in Wales and England,
 attending several yearly meetings and visiting meetings throughout much of England.
 Though illness interrupted his journey for a time, he continued his labors,
 giving particular attention to the government and discipline of the church.
@@ -90,9 +95,11 @@ and spent some time in Dublin before reaching his home near Rosenallis. Soon aft
 he and Mary Strangman presented their intentions of marriage to Friends.
 He also joined in efforts to oppose proposed legislation concerning tithes and attended
 the Half-year`'s Meeting in Dublin before returning home,
-where he recovered from another period of illness.]
+where he recovered from another period of illness.
 
-Returning to his journal:
+[.offset]
+Returning to his journal:]
+____
 
 Friends having had my intentions of marriage with Mary Strangman under their
 consideration for some time, and inquiries having been made, and all things being clear,^
