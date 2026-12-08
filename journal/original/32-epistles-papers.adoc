@@ -1,8 +1,7 @@
 == Epistles and Papers of William Edmundson.
 
 [.blurb]
-An epistle to Friends, written in Jamaica.
-1671.
+=== An epistle to Friends, written in Jamaica. 1671.
 
 [.salutation]
 Dear Friends,
@@ -244,7 +243,7 @@ who cares not for the flocks, but for the fleece?
 Have you endeavoured to keep the flocks, over which you pretend to be overseers,
 marked with the Lamb`'s mark in their foreheads, that they may be known to be his?
 For if they be not, but marked with another mark, will he not say, "`Depart,
-I know ye not?`"
+I know ye not`"?
 Have you acquainted the flocks with the fold of peace and safety,
 and with the way to come into it gently, and to rest in meekness and quietness?
 Or have you not been negligent, and let them grow wild,
@@ -484,7 +483,7 @@ yet through the Lord`'s mercy and help we got safe off, and landed well.
 I was very sickly and weak in body, whilst I was in that island,
 and my spirit oppressed with wrong things there,
 so that I was bowed down in body and mind, yet I kept meetings.
-After nine days abode there I sailed to this island, and have had several meetings,
+After nine days`' abode there I sailed to this island, and have had several meetings,
 and several people of account resort to them, and are very tender and loving.
 I am now very well, blessed be the Lord, and intend, if the Lord will,
 when clear in this island, to sail to Antigua,
