@@ -1335,3 +1335,6 @@ This from Your ancient friend and brother,
 
 [.signed-section-signature]
 William Edmundson.
+
+[.signed-section-context-close]
++++[1708.]+++
